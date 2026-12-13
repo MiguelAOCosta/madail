@@ -82,3 +82,17 @@
   .project-card:hover .project-card-img,
   .project-card:focus-within .project-card-img { transform: none; }
 }
+
+/* Legibility fixes after live mobile check: images were lost under dark overlays. */
+.hero {
+  background:
+    linear-gradient(rgba(9, 11, 14, 0.45), rgba(9, 11, 14, 0.72)),
+    url("https://miguelaocosta.github.io/madail-website/assets/images/home/hero.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.project-card-link::after {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.72) 100%);
+}
+header { background-color: rgba(9, 11, 14, 0.72); }

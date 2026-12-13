@@ -20,7 +20,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(9, 11, 14, 0.55), rgba(9, 11, 14, 0.88));
+  background: linear-gradient(to bottom, rgba(9, 11, 14, 0.30), rgba(9, 11, 14, 0.78));
 }
 .page-hero-container {
   position: relative;
