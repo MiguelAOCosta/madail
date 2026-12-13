@@ -1,0 +1,25 @@
+.home-about {
+  background-color: var(--color-bg);
+}
+
+.home-about .primary-info {
+  margin-bottom: var(--space-16);
+}
+
+.home-about-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media screen and (min-width: 600px) {
+  .home-about-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 900px) {
+  .home-about-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

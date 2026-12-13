@@ -1,0 +1,5 @@
+@media screen and (min-width: 800px) {
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: none; }
+  .portfolio-grid .project-card--featured { grid-column: 1 / span 2; grid-row: auto; min-height: 420px; }
+  .portfolio-grid .project-card:not(.project-card--featured) { min-height: 320px; height: auto; }
+}

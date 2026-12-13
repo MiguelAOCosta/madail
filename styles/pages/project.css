@@ -1,0 +1,17 @@
+.project-nav { padding-block: var(--space-16); background-color: var(--color-bg-secondary); border-top: 1px solid var(--color-border); }
+.project-nav-grid { display: grid; gap: var(--space-4); }
+@media screen and (min-width: 700px) { .project-nav-grid { grid-template-columns: 1fr 1fr; } }
+.project-nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-8);
+  background-color: var(--color-card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  transition: var(--transition-base);
+}
+.project-nav-link:hover { background-color: var(--color-card-hover); border-color: var(--color-border-primary); }
+.project-nav-link strong { font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); }
+.project-nav-link--next { text-align: right; align-items: flex-end; }
+.project-nav-link .secondary-info i { color: var(--color-primary); }

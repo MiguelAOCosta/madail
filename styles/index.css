@@ -1,0 +1,38 @@
+/* BASE */
+@import url("./base/variables.css");
+@import url("./base/reset.css");
+@import url("./base/global.css");
+
+/* LAYOUT */
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+@import url("./layout/layout.css");
+
+/* COMPONENTS */
+@import url("./components/buttons.css");
+@import url("./components/links.css");
+@import url("./components/project-card.css");
+@import url("./components/language-switcher.css");
+@import url("./components/section.css");
+@import url("./components/cards.css");
+@import url("./components/process-flow.css");
+
+/* HOME */
+@import url("./sections/hero.css");
+@import url("./sections/home-about.css");
+@import url("./sections/featured-projects.css");
+@import url("./sections/home-services.css");
+@import url("./sections/home-about-work.css");
+
+/* ALL PAGES */
+
+@import url("./sections/contact-section.css");
+
+/* INNER PAGES (added to complete the site) */
+@import url("./components/site-chrome.css");
+@import url("./components/page-hero.css");
+@import url("./pages/about.css");
+@import url("./pages/services.css");
+@import url("./pages/portfolio.css");
+@import url("./pages/project.css");
+@import url("./pages/contact.css");

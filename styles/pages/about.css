@@ -1,0 +1,24 @@
+.about-figure img { height: 100%; min-height: 280px; }
+.quote {
+  margin-top: var(--space-16);
+  padding: var(--space-10);
+  border-left: 4px solid var(--color-primary);
+  background-color: var(--color-card);
+  border-radius: var(--card-radius);
+}
+.quote p {
+  font-size: clamp(var(--font-size-md), 2.5vw, var(--font-size-lg));
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-relaxed);
+  max-width: 52ch;
+}
+.quote cite {
+  display: block;
+  margin-top: var(--space-5);
+  color: var(--color-primary);
+  font-style: normal;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}

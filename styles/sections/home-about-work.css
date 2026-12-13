@@ -1,0 +1,65 @@
+.home-about-work {
+  background-color: var(--color-bg-secondary);
+}
+
+.home-about-work .section-intro > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.home-about-work-img {
+  border-radius: var(--card-radius);
+  object-fit: cover;
+}
+
+.home-about-work .section-intro .text-link {
+  color: var(--color-text);
+}
+
+.home-about-work .section-intro .text-link i {
+  color: var(--color-primary);
+}
+
+.home-about-work-list {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.home-about-work-list li {
+  display: flex;
+}
+
+.home-about-work-list li > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  padding-top: var(--space-4);
+
+  border-top: 1px solid var(--color-border);
+}
+
+.home-about-work-list li > i {
+  margin-top: var(--space-4);
+
+  display: none;
+}
+
+@media screen and (min-width: 600px) {
+  .home-about-work-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+@media screen and (min-width: 1100px) {
+  .home-about-work-list {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+
+  .home-about-work-list li > i {
+    display: block;
+  }
+}

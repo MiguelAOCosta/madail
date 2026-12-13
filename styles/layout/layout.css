@@ -1,0 +1,42 @@
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+
+  padding-inline: var(--container-padding);
+  margin-inline: auto;
+}
+
+.hero .container {
+  padding-top: calc(var(--header-height) + var(--space-6));
+  padding-bottom: var(--space-12);
+}
+
+main > section:not(.hero, .section-contact) {
+  padding-block: var(--space-16);
+}
+
+.section-intro {
+  margin-block: var(--space-16);
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+
+  align-items: start;
+}
+
+@media screen and (min-width: 900px) {
+  .section-intro {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  main > section:not(.hero, .section-contact) {
+    padding-block: var(--space-24);
+  }
+
+  .hero .container {
+    padding-block: var(--space-24);
+  }
+}

@@ -1,0 +1,72 @@
+/* Inner-page hero + breadcrumbs, in the homepage's visual language. */
+
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(600px 300px at 85% 0%, var(--color-primary-glow), transparent 70%),
+    var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border);
+}
+.page-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.page-hero--image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(9, 11, 14, 0.55), rgba(9, 11, 14, 0.88));
+}
+.page-hero-container {
+  position: relative;
+  z-index: 1;
+  padding-top: calc(var(--header-height) + var(--space-12));
+  padding-bottom: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.page-hero .secondary-title { margin-bottom: var(--space-5); }
+.page-title {
+  font-size: clamp(var(--font-size-xl), 6vw, var(--font-size-3xl));
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-wide);
+  max-width: 18ch;
+}
+.page-hero-intro { margin-top: var(--space-6); max-width: 62ch; }
+
+.breadcrumbs { margin-bottom: var(--space-10); }
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+.breadcrumbs li { display: flex; align-items: center; gap: var(--space-2); color: var(--color-text-muted); }
+.breadcrumbs li + li::before { content: "/"; color: var(--color-primary); }
+.breadcrumbs a { color: var(--color-text-secondary); transition: var(--transition-base); }
+.breadcrumbs a:hover { color: var(--color-text); }
+.breadcrumbs li[aria-current="page"] { color: var(--color-text); }
+
+.page-section { padding-block: var(--space-16); }
+@media screen and (min-width: 1024px) {
+  .page-section { padding-block: var(--space-24); }
+  .page-hero-container { padding-bottom: var(--space-24); }
+}
+
+.prose { display: flex; flex-direction: column; gap: var(--space-6); }
+.prose--wide { max-width: 72ch; }
+.prose-grid { display: grid; gap: var(--space-10); margin-bottom: var(--space-16); }
+@media screen and (min-width: 900px) {
+  .prose-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
+}
